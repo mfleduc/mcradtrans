@@ -1,0 +1,14 @@
+Package: mcradtrans
+Type: Package
+Title: What the Package Does (Title Case)
+Version: 0.1.0
+Author: Matthew LeDuc
+Maintainer: Matthew LeDuc <Matthew.LeDuc@colorado.edu>
+Description: More about what it does (maybe more than one line)
+    Use four spaces when indenting paragraphs within the Description.
+License: What license is it under?
+Encoding: UTF-8
+LazyData: true
+Imports: Rcpp (>= 1.0.12)
+LinkingTo: Rcpp
+RoxygenNote: 7.3.2
