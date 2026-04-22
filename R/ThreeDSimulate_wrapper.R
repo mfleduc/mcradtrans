@@ -26,7 +26,9 @@
 # ==============================================================================
 # Main simulation wrapper
 # ==============================================================================
-
+#' @useDynLib mcradtrans, .registration=TRUE
+#' @importFrom Rcpp sourceCpp
+NULL
 #' 3D Monte Carlo Radiative Transfer Simulation
 #'
 #' Simulates photon transport through a horizontally infinite 3D layer

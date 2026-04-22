@@ -21,7 +21,9 @@
 # ==============================================================================
 # Main simulation wrapper
 # ==============================================================================
-
+#' @useDynLib mcradtrans, .registration=TRUE
+#' @importFrom Rcpp sourceCpp
+NULL
 #' Two-Stream Monte Carlo Radiative Transfer Simulation
 #'
 #' Simulates photon transport through a plane-parallel layer using the
